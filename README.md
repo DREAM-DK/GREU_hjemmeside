@@ -83,7 +83,8 @@ documentation.html       Documentation
 user-guide.html          User guide
 get-the-model.html       Get the model
 applications.html        Applications
-analysis-tsi-paper.html  One analysis record
+analysis-tsi-paper.html  One analysis record (TSI 2024 paper)
+analysis-ceep-it-d21.html One analysis record (CEEP-IT D2.1)
 project-tsi-2024.html    One project page (TSI 2024)
 project-version-2-0.html One project page (Version 2.0)
 news.html                News
@@ -104,7 +105,7 @@ wide: the 1240 px page rendered at three times scale.
 
 **This is a dated snapshot, not a mirror of the pages.** It was last refreshed
 on 3 November 2026 and is no longer regenerated as a matter of course. It
-covers ten of the sixteen pages. The six project pages — TSI 2024,
+covers ten of the seventeen pages. The six project pages — TSI 2024,
 TSI 2026, Version 2.0, Viet Nam, FinReform and Belgium — have
 no image here at all.
 Before pasting one into a deck, check it against the page.
