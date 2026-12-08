@@ -32,12 +32,14 @@ The coloured discs **are** DREAM's models. Used as wallpaper they would say
 The quiet register is the same arrangement of discs drawn entirely in mist. It
 introduces no sixth colour and makes no claim about the family.
 
-The grid and the quiet discs fade out towards the bottom of the band they sit
-in, and the band has no bottom rule. Because the band keeps the page
-background colour, there is nothing left to mark where it ended: the graphic
-simply runs out and the page continues. The signup band is the exception. It
-has its own colour and its own rules top and bottom, so its edge is deliberate
-and the grid stays even across it.
+On the hero and the page heads the grid is eleven squares tall, as on the
+title page of the documentation and the user guide. It holds for the first
+half and fades over the second, so the fade finishes below the head. The quiet
+discs fade inside the head. The head has no bottom rule, and it keeps the page
+background colour, so nothing marks where the graphic ended: it runs out and
+the page continues. The signup band is the exception. It has its own colour
+and its own rules top and bottom, so its edge is deliberate and the grid stays
+even across it.
 
 The five colours and the rule that green is never decoration are in
 `assets/site.css`. The grid is mist, the quiet discs are mist, and the only

@@ -341,7 +341,9 @@ p { margin: 0 0 16px; }
 
 .hero {
   position: relative;
-  overflow: hidden;
+  /* Clip the figure at the sides. The grid is allowed to run below the hero. */
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .hero h1 { max-width: 16ch; }
@@ -670,7 +672,7 @@ footer.site .legal a { color: #BFC9C2; }
 
 /* The grid sits on its own layer so it can be masked. The band keeps the page
    background colour, so once the grid has faded there is nothing left to mark
-   where the band ended. */
+   where it ended. */
 
 .gridpaper {
   position: relative;
@@ -690,7 +692,22 @@ footer.site .legal a { color: #BFC9C2; }
   pointer-events: none;
 }
 
+/* Title page of the documentation and the user guide: eleven squares
+   (11 × 2.1 cm), solid for the first half, then a fade. The same here, in
+   80 px squares, so the fade finishes below the head instead of inside it. */
+.hero.gridpaper::before,
+.pagehead.gridpaper::before {
+  bottom: auto;
+  height: calc(11 * 80px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(5.5 * 80px), transparent calc(11 * 80px));
+  mask-image: linear-gradient(to bottom, #000 0, #000 calc(5.5 * 80px), transparent calc(11 * 80px));
+}
+
 .gridpaper > * { position: relative; z-index: 1; }
+
+/* The grid of a head runs on below it, so what follows must sit above it. */
+main > :not(.gridpaper),
+footer.site { position: relative; z-index: 1; }
 
 .hero .wrap {
   position: relative;
@@ -710,7 +727,9 @@ footer.site .legal a { color: #BFC9C2; }
 
 .pagehead {
   position: relative;
-  overflow: hidden;
+  /* Clip the constellation at the right edge. The grid runs below the head. */
+  overflow-x: clip;
+  overflow-y: visible;
   padding: 40px 0 44px;
 }
 
@@ -801,6 +820,12 @@ footer.site .legal a { color: #BFC9C2; }
   .meta-table th { border-bottom: 0; padding-bottom: 0; }
   .meta-table td { padding-top: 2px; }
   /* The grid squares are tuned for a wide band; at this width they read as
-     stripes, so the paper goes plain. */
+     stripes, so the squares are smaller. The fade still covers eleven of them. */
   .gridpaper::before { background-size: 48px 48px; }
+  .hero.gridpaper::before,
+  .pagehead.gridpaper::before {
+    height: calc(11 * 48px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(5.5 * 48px), transparent calc(11 * 48px));
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(5.5 * 48px), transparent calc(11 * 48px));
+  }
 }
